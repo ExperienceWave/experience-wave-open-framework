@@ -1,64 +1,126 @@
 # Experience Wave Open Framework
 
-**Experience Wave** is an open, AI-ready operating framework for helping businesses diagnose, design, and improve Brand, Customer, and Employee Experience as one compounding system.
+**Experience Wave** is an open, AI-ready operating framework for helping businesses diagnose, design, and improve Customer First, Employee Always, and Brand Forever as one compounding business system.
 
-It is built on one simple belief:
+It is built on one simple question:
 
-> Great businesses do not create isolated experience improvements.  
-> They create waves.
+> Are you making ripples?  
+> Or are you making waves?
 
-## What Experience Wave Does
+Most businesses create isolated improvements. A campaign. A journey map. A staff training session. A service script. A new logo. These can create ripples.
 
-Experience Wave helps business owners and teams move from diagnosis to action.
+Experience Wave helps businesses align the three waves that already run through every business:
 
-It helps you:
+```text
+Customer First | Employee Always | Brand Forever
+```
 
-1. Understand where your business experience is weak.
-2. Identify whether the main gap is in **Brand Forever**, **Customer First**, or **Employee Always**.
-3. Follow the right playbook to improve the business.
-4. Use AI to support practical work such as strategy review, competitive intelligence, customer journey mapping, employee experience review, brand communication, and experience innovation.
+When they move separately, energy scatters.  
+When they move together, they amplify.
 
-## The Core Formula
+## Core Formula
+
+```text
+Customer First = Employee Always = Brand Forever
+```
+
+Or in operating language:
 
 ```text
 Customer First + Employee Always + Brand Forever = Experience Wave
 ```
 
-When these forces move separately, the business creates **ripples**.
-
-When they move together, the business creates **waves**.
-
-## The Three Experience Forces
+## The Three Pillars
 
 ### Customer First
 
-Customer First means understanding what customers are trying to achieve, where they face friction, and how the business can create value through better journeys, services, and experiences.
+**The pillar that drives revenue.**
+
+Customer First begins with one question:
+
+```text
+Who is on the other side?
+```
+
+It is built on three elements:
+
+1. **Customer Job** — what the customer is really trying to accomplish
+2. **Experience Journey** — the sum of every touchpoint from first interaction to forever
+3. **Experience Innovation** — the continuous practice of making the experience better, different, or newly relevant
 
 ### Employee Always
 
-Employee Always means recognizing that employees carry the promise of the business. If the internal experience is unclear, inconsistent, or unsupported, the external experience will eventually break.
+**The pillar that powers delivery.**
+
+Employee Always is the commitment that people are never the first thing to cut and always the first thing to build.
+
+It is built on three elements:
+
+1. **Company Culture** — where the right people gather
+2. **Effective Organization** — where potential becomes performance
+3. **Leadership Pipeline** — where the future is built through Find, Grow, Keep
 
 ### Brand Forever
 
-Brand Forever means building meaning, trust, distinction, and endurance. Brand is not only what a business says. Brand is what customers and employees repeatedly experience.
+**The pillar that builds love.**
 
-## The 9 Dimensions
+Brand Forever is about building a brand people would genuinely miss if it disappeared tomorrow.
 
-Experience Wave works through 9 practical dimensions.
+It is built on three elements:
 
-| Force | Dimension 1 | Dimension 2 | Dimension 3 |
+1. **Business Strategy** — finding the position no competitor can take
+2. **Brand Communication** — making the position known, felt, carried, and acted on
+3. **Brand Evolution** — knowing when to move and what to keep
+
+## The Nine Elements
+
+| Pillar | Element 1 | Element 2 | Element 3 |
 |---|---|---|---|
-| Brand Forever | Business Strategy | Competitive Intelligence | Brand Communication |
-| Customer First | Jobs-to-be-Done | Customer Journey | Experience Innovation |
-| Employee Always | Employee Promise | Employee Journey | Capability & Behavior |
+| Customer First | Customer Job | Experience Journey | Experience Innovation |
+| Employee Always | Company Culture | Effective Organization | Leadership Pipeline |
+| Brand Forever | Business Strategy | Brand Communication | Brand Evolution |
 
-Each playbook also includes an evolution loop so the business can keep improving over time.
+## The 0 → 1 → ∞ Lens
+
+Experience Wave is not a recipe.
+
+A recipe gives fixed proportions. The result is always the same.
+
+Experience Wave is a lens.
+
+Point it at the business. See which wave needs the most attention. Move accordingly.
+
+```text
+0 → 1 → ∞
+```
+
+### Zero
+
+Nothing is proven yet.
+
+- Employee Always leads because everything downstream depends on who is in the room.
+- Customer First is the test because the only proof is a customer who returns.
+- Brand Forever is a compass because it guides decisions before it becomes a market asset.
+
+### One
+
+The model works. Customers return. The team delivers.
+
+- Brand Forever becomes primary because the business now needs to be known beyond existing customers.
+- Employee Always shifts from culture to organization.
+- Customer First becomes evolutionary: protect what works and deepen the journey.
+
+### Infinity
+
+The wave becomes self-sustaining.
+
+- Brand Forever leads by evolving, never by standing still.
+- Customer First must turn revolutionary again to open the next chapter.
+- Employee Always becomes pipeline above everything else.
 
 ## How To Use This Repository
 
-Start with one of these paths.
-
-### If you want to understand the thinking
+### If you want to understand the framework
 
 Read:
 
@@ -66,7 +128,7 @@ Read:
 framework.md
 ```
 
-### If you want to understand how Experience Wave works as an operating system
+### If you want to run Experience Wave as an operating system
 
 Read:
 
@@ -74,7 +136,7 @@ Read:
 operating-model.md
 ```
 
-### If you want to diagnose your business
+### If you want to diagnose a business
 
 Use:
 
@@ -82,14 +144,14 @@ Use:
 diagnostic-canvas.md
 ```
 
-### If you already know your weakest area
+### If you already know which pillar is weak
 
 Use the relevant playbook:
 
 ```text
-playbooks/brand-forever.md
 playbooks/customer-first.md
 playbooks/employee-always.md
+playbooks/brand-forever.md
 ```
 
 ### If you want to use Experience Wave with AI
@@ -100,68 +162,7 @@ Use:
 skills/experience-wave-advisor/SKILL.md
 ```
 
-You can paste the Skill instructions into an AI tool and ask it to help you run the Experience Wave process.
-
-## Example Use Cases
-
-Experience Wave can help diagnose and improve situations such as:
-
-- An SME has steady sales but weak brand distinction.
-- A restaurant has many first-time customers but weak repeat visits.
-- A professional services firm has good referrals but unclear positioning.
-- A retail business has customer complaints but no clear service improvement system.
-- A startup has good product reviews but weak internal culture.
-- An NGO has passionate staff but unclear external communication.
-- A family business wants to modernize without losing its heritage.
-- A luxury brand has strong heritage but younger customers see it as distant.
-
-## For Business Owners
-
-You can use Experience Wave as a practical business review system.
-
-The basic process is:
-
-```text
-Describe the business
-→ Diagnose the experience system
-→ Identify the weakest force
-→ Select the right playbook
-→ Generate practical outputs
-→ Decide the next actions
-→ Repeat the review
-```
-
-## For Consultants, Educators, and Facilitators
-
-You may use the framework for:
-
-- Business review
-- Brand strategy
-- Customer experience improvement
-- Employee experience improvement
-- Workshop design
-- Training programs
-- Advisory sessions
-- AI-assisted consulting
-- Teaching and research
-
-## For AI Builders
-
-Experience Wave is designed to be AI-ready.
-
-You may use this framework to build:
-
-- Diagnostic tools
-- Advisory agents
-- Workshop generators
-- Journey mapping tools
-- Brand review tools
-- Employee experience tools
-- SME business improvement apps
-
-Suggested attribution:
-
-> Based on the Experience Wave Open Framework by Daryl Choy.
+You can paste the Skill file into an AI tool and ask it to help you run the Experience Wave process.
 
 ## Repository Structure
 
@@ -172,13 +173,45 @@ experience-wave-open-framework/
 ├── operating-model.md
 ├── diagnostic-canvas.md
 ├── playbooks/
-│   ├── brand-forever.md
 │   ├── customer-first.md
-│   └── employee-always.md
+│   ├── employee-always.md
+│   └── brand-forever.md
 ├── skills/
 │   └── experience-wave-advisor/
 │       └── SKILL.md
 └── LICENSE.md
+```
+
+## Who This Is For
+
+Experience Wave is for:
+
+- Business owners
+- SME founders
+- Consultants
+- Brand, CX, and EX practitioners
+- HR and culture teams
+- Customer experience teams
+- Educators
+- AI builders
+
+## What People Can Build With It
+
+This open framework can be used to build:
+
+- Business diagnosis tools
+- AI advisory agents
+- Customer journey tools
+- Brand review tools
+- Employee experience tools
+- Workshop templates
+- SME operating dashboards
+- Training programs
+
+Suggested attribution:
+
+```text
+Based on the Experience Wave Open Framework by Daryl Choy.
 ```
 
 ## Origin
@@ -187,11 +220,15 @@ Experience Wave was created by **Daryl Choy** to connect Brand Experience, Custo
 
 Core expression:
 
-> Customer First. Employee Always. Brand Forever.
+```text
+Customer First. Employee Always. Brand Forever.
+```
 
 Chinese expression:
 
-> 客戶一位、員工一路、品牌一世
+```text
+客戶一位、員工一路、品牌一世
+```
 
 ## License
 

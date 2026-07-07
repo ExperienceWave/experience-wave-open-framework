@@ -2,45 +2,43 @@
 
 ## 1. Purpose
 
-The Experience Wave Operating Model explains how the framework moves from diagnosis to action.
+The Experience Wave Operating Model explains how to move from business diagnosis to practical action.
 
-Diagnosis is only the first step.
+Diagnosis is only the entry point.
 
-The real value of Experience Wave is helping a business owner decide:
+The real work is to decide:
 
 ```text
-What is weak?
-Why does it matter?
-Where should we start?
-What should we work on?
-What output should we create?
-What action should we take next?
+Which wave needs the most attention now?
+What pillar should lead?
+What element should be worked on first?
+What output should be created?
+What action should the business take next?
 ```
 
 ## 2. The Operating Flow
 
-Experience Wave follows this operating flow:
-
 ```text
 Business Intake
 → Experience Diagnosis
-→ Weakest Force Selection
-→ Pathway Selection
+→ 0 → 1 → ∞ Stage Reading
+→ Pillar Priority
+→ Element Selection
 → Playbook Execution
 → Output Creation
-→ Action Roadmap
+→ First-Wave Actions
 → Review and Evolution
 ```
 
-## 3. Step 1: Business Intake
+## 3. Business Intake
 
-Before diagnosis, collect basic business context.
+Start with enough context to understand the business.
 
 Ask:
 
 - What does the business sell?
 - Who does it serve?
-- Where does it operate?
+- What market is it in?
 - What is the current business challenge?
 - What has changed recently?
 - What is working?
@@ -48,235 +46,279 @@ Ask:
 - What does the owner want to improve?
 - What does success look like in the next 3 to 12 months?
 
-The goal is not to collect everything.
+Do not ask everything at once. Ask only what is needed to make a useful first diagnosis.
 
-The goal is to understand enough to make a useful first diagnosis.
+## 4. Experience Diagnosis
 
-## 4. Step 2: Experience Diagnosis
-
-Assess the business across the three forces:
+Diagnose the business across the three pillars:
 
 ```text
-Brand Forever
 Customer First
 Employee Always
+Brand Forever
 ```
 
-For each force, identify:
+Use the nine elements:
 
-- Current strength
-- Current weakness
+| Pillar | Element 1 | Element 2 | Element 3 |
+|---|---|---|---|
+| Customer First | Customer Job | Experience Journey | Experience Innovation |
+| Employee Always | Company Culture | Effective Organization | Leadership Pipeline |
+| Brand Forever | Business Strategy | Brand Communication | Brand Evolution |
+
+For each pillar, identify:
+
+- Strength
+- Weakness
 - Evidence
 - Business impact
 - Urgency
-- Relationship with the other two forces
+- Relationship with the other pillars
 
-A weak area should not be judged by opinion alone.
+## 5. Stage Reading: 0 → 1 → ∞
 
-Look for evidence.
+Experience Wave is not a fixed sequence. It is a dynamic lens.
 
-Examples:
+The same business may need a different mix depending on its stage.
 
-- Weak repeat customers
-- Poor complaint handling
-- Unclear positioning
-- Inconsistent service
-- Low staff confidence
-- Weak referrals
-- High customer acquisition cost
-- Confusing communication
-- Internal misalignment
+### Zero
 
-## 5. Step 3: Weakest Force Selection
+Zero means nothing is proven.
 
-After diagnosis, identify the weakest force.
+Signals:
 
-The weakest force is not always the most visible problem.
+- No reliable repeat customers
+- Founder still carries everything
+- Culture has not formed
+- Brand is not yet recognized
+- Business model is still being tested
 
-For example:
-
-- Poor customer complaints may look like a Customer First problem, but the root cause may be Employee Always if staff are not empowered.
-- Weak sales may look like a Customer First problem, but the root cause may be Brand Forever if positioning is unclear.
-- Poor brand reputation may look like a Brand Forever problem, but the root cause may be Customer First if the delivered experience is poor.
-
-The system should distinguish symptoms from root causes.
-
-## 6. Step 4: Pathway Selection
-
-Use the weakest force to select the starting pathway.
+Priority logic:
 
 ```text
-If Brand Forever is weakest:
-Run the Brand Forever Playbook.
-
-If Customer First is weakest:
-Run the Customer First Playbook.
-
-If Employee Always is weakest:
-Run the Employee Always Playbook.
+Employee Always leads.
+Customer First tests.
+Brand Forever guides.
 ```
 
-If two forces are equally weak, choose the force that is causing the greatest business damage now.
+Key questions:
 
-## 7. Step 5: Playbook Execution
+- Do the right people believe in this enough to build it?
+- Are customers returning without being pushed?
+- Does the business know what it stands for?
 
-Each playbook turns the diagnosis into structured work.
+### One
 
-### Brand Forever Playbook
+One means the model works.
 
-Use when the business has weak strategy, unclear positioning, poor differentiation, inconsistent messaging, or weak long-term brand memory.
+Signals:
 
-Core work:
+- Customers return
+- The team can deliver without the founder doing everything
+- The business has a working offer
+- Growth is possible but not yet self-sustaining
+- The market may not know the business clearly
+
+Priority logic:
+
+```text
+Brand Forever becomes primary.
+Employee Always shifts from culture to organization.
+Customer First becomes evolutionary.
+```
+
+Key questions:
+
+- Does anyone outside existing customers know this business exists?
+- Is the brand position clear enough to be held consistently?
+- Can the organization scale beyond the founding team?
+- Are the customer moments of truth deliberately designed?
+
+### Infinity
+
+Infinity means the wave is self-sustaining.
+
+Signals:
+
+- Brand starts pulling customers independent of active selling
+- Customers come because of what the brand stands for
+- The business is known beyond individual products or campaigns
+- The system can outlast individuals
+- The risk is stagnation
+
+Priority logic:
+
+```text
+Brand Forever leads by evolving.
+Customer First must turn revolutionary again.
+Employee Always becomes pipeline above everything else.
+```
+
+Key questions:
+
+- Is the brand still moving before the market forces it to?
+- What next chapter must be opened?
+- Can the culture and knowledge outlast current leaders?
+
+## 6. Pillar Priority
+
+After diagnosis and stage reading, decide which pillar should lead.
+
+### Customer First leads when:
+
+- Customers do not return
+- Pain points are repeated
+- The journey is confusing
+- The business does not understand the customer job
+- The experience is functional but forgettable
+- Innovation is needed around the customer job
+
+### Employee Always leads when:
+
+- The wrong people are in the room
+- Culture is drifting or breaking
+- Teams cannot collaborate
+- Service delivery is inconsistent
+- The business depends too much on one person
+- The pipeline of people is weak
+
+### Brand Forever leads when:
+
+- The business is not clearly differentiated
+- The market does not know what the business stands for
+- Communication is not turning into action
+- The brand is aging or standing still
+- The business has a working model but weak market pull
+- The brand needs to evolve before the market forces it to
+
+## 7. Element Selection
+
+Once the leading pillar is selected, choose the right element.
+
+### Customer First Elements
+
+```text
+Customer Job
+Experience Journey
+Experience Innovation
+```
+
+Start with Customer Job if the business does not know what customers are really trying to accomplish.
+
+Start with Experience Journey if the job is clear but the journey is weak, fragmented, or forgettable.
+
+Start with Experience Innovation if the journey works but has become ordinary, expected, or vulnerable to competitors.
+
+### Employee Always Elements
+
+```text
+Company Culture
+Effective Organization
+Leadership Pipeline
+```
+
+Start with Company Culture if the issue is belonging, identity, values in action, or people fit.
+
+Start with Effective Organization if the issue is collaboration, role clarity, authority, tools, or cross-team delivery.
+
+Start with Leadership Pipeline if the issue is succession, growth, retention, knowledge transfer, or future leaders.
+
+### Brand Forever Elements
 
 ```text
 Business Strategy
-→ Competitive Intelligence
-→ Brand Communication
-→ Brand Evolution
+Brand Communication
+Brand Evolution
 ```
 
-### Customer First Playbook
+Start with Business Strategy if the position is unclear or undifferentiated.
 
-Use when the business has weak customer understanding, poor repeat purchase, poor journey design, repeated complaints, or missed experience opportunities.
+Start with Brand Communication if the position exists but is not known, felt, carried, or acted on.
 
-Core work:
+Start with Brand Evolution if the brand is losing relevance, standing still, or unsure what to keep and what to change.
+
+## 8. Playbook Execution
+
+Use the relevant playbook:
 
 ```text
-Jobs-to-be-Done
-→ Customer Journey
-→ Pain Points and Sweet Spots
-→ Experience Innovation
+playbooks/customer-first.md
+playbooks/employee-always.md
+playbooks/brand-forever.md
 ```
 
-### Employee Always Playbook
+Each playbook should produce practical outputs.
 
-Use when the business has inconsistent delivery, unclear internal expectations, weak staff ownership, poor service behavior, or internal friction affecting customers.
+## 9. Output Creation
 
-Core work:
-
-```text
-Employee Promise
-→ Employee Journey
-→ Capability and Behavior
-→ Employee Experience Evolution
-```
-
-## 8. Step 6: Output Creation
-
-Experience Wave should produce useful outputs, not only advice.
-
-Depending on the pathway, outputs may include:
-
-### Brand Forever Outputs
-
-- Business strategy summary
-- Competitive intelligence map
-- Brand positioning statement
-- Brand promise
-- Messaging pillars
-- Brand communication direction
-- Brand evolution roadmap
+Experience Wave should produce useful business outputs.
 
 ### Customer First Outputs
 
-- Customer profile
-- Jobs-to-be-Done summary
-- Customer journey map
-- Pain point list
-- Sweet spot opportunities
-- Experience innovation ideas
-- Customer improvement roadmap
+- Customer Job summary
+- Experience Journey map
+- Moments of Truth
+- Pain point and emotion map
+- Experience Innovation opportunities
+- Evolutionary or revolutionary innovation direction
+- Customer First action roadmap
 
 ### Employee Always Outputs
 
-- Employee promise
-- Internal journey map
-- Employee pain point list
-- Delivery blockers
-- Capability gaps
-- Behavior standards
-- Rituals and training needs
-- Employee experience roadmap
+- Culture state diagnosis
+- Culture behavior map
+- Effective Organization review
+- 做人 / 做事 gap analysis
+- Leadership Pipeline map
+- Find / Grow / Keep actions
+- Employee Always action roadmap
 
-## 9. Step 7: Action Roadmap
+### Brand Forever Outputs
 
-After the playbook, convert outputs into action.
+- Competitor / Customer / Company strategy review
+- Differentiation position
+- Audience / Message / Medium / Proof communication plan
+- Brand Evolution trigger diagnosis
+- Expression / Offering / Presence evolution map
+- Brand Forever action roadmap
 
-Use three time horizons:
+## 10. First-Wave Actions
 
-```text
-Now
-Next
-Later
-```
+End every diagnosis with practical action.
 
-### Now
+Use three horizons:
 
-Actions that can be done immediately with low cost and high clarity.
+| Horizon | Meaning |
+|---|---|
+| Now | Immediate actions with low friction |
+| Next | Coordinated actions that need more development |
+| Later | Deeper system, strategy, or evolution work |
 
-### Next
+## 11. Review Rhythm
 
-Actions that need coordination, content development, training, journey redesign, or customer validation.
-
-### Later
-
-Actions that need deeper investment, system changes, product changes, or brand evolution.
-
-## 10. Step 8: Review and Evolution
-
-Experience Wave should be reviewed regularly.
-
-Recommended rhythm:
+Suggested rhythm:
 
 ```text
 Monthly: Review actions and evidence.
-Quarterly: Re-run diagnosis.
-Yearly: Review business strategy and brand evolution.
+Quarterly: Re-run the Experience Wave diagnosis.
+Yearly: Review the 0 → 1 → ∞ stage and evolution needs.
 ```
 
-The business should ask:
+## 12. Operating Rule
 
-- What improved?
-- What remained weak?
-- What new pain points appeared?
-- What changed in the market?
-- What changed in customer expectations?
-- What changed internally?
-- What should become the next wave?
-
-## 11. The Role of AI
-
-AI can support Experience Wave by helping to:
-
-- Ask diagnostic questions
-- Summarize business context
-- Identify possible root causes
-- Generate competitive intelligence prompts
-- Draft customer journey maps
-- Organize pain points
-- Propose sweet spots
-- Draft brand messages
-- Create employee behavior standards
-- Build action roadmaps
-- Review progress
-
-AI should not pretend to know the business without evidence.
-
-It should ask for context, state assumptions, and separate diagnosis from recommendation.
-
-## 12. Operating Principle
-
-Experience Wave should always move from:
+Always move from:
 
 ```text
 Observation
 → Interpretation
 → Diagnosis
-→ Pathway
+→ Stage
+→ Pillar
+→ Element
 → Output
 → Action
 ```
 
 Do not jump from problem to solution too quickly.
 
-A better wave starts with a better diagnosis.
+A better wave starts with a clearer reading of the business.
